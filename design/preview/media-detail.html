@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>X Frameza — Photo detail</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>body{font-family:ui-sans-serif,system-ui,sans-serif}</style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+
+<header class="sticky top-0 z-40 border-b border-slate-800 bg-slate-950/80 backdrop-blur">
+  <div class="mx-auto flex h-16 max-w-7xl items-center gap-4 px-6">
+    <a href="index.html" class="flex items-center gap-2 text-lg font-bold"><span class="text-sky-400">◉</span> X Frameza</a>
+    <div class="ml-auto flex items-center gap-2">
+      <button class="rounded-md px-3 py-1.5 text-sm hover:bg-slate-800">Log in</button>
+      <button class="rounded-md bg-sky-500 px-3 py-1.5 text-sm font-medium text-white">Sign up</button>
+    </div>
+  </div>
+</header>
+
+<main class="mx-auto max-w-7xl px-6 py-6">
+  <div class="grid gap-6 lg:grid-cols-[1fr_360px]">
+    <div class="space-y-6">
+      <div class="overflow-hidden rounded-xl border border-slate-800 bg-slate-900">
+        <img src="https://picsum.photos/seed/frameza-3/1200/800" class="w-full object-contain" alt="Golden Horizon" />
+      </div>
+
+      <!-- Comments -->
+      <section class="rounded-xl border border-slate-800 p-5">
+        <h2 class="mb-4 text-lg font-semibold">💬 Comments (3)</h2>
+        <div class="mb-6 flex gap-2">
+          <textarea class="w-full rounded-md border border-slate-700 bg-slate-900 px-3 py-2 text-sm" placeholder="Share your thoughts…"></textarea>
+          <button class="rounded-md bg-sky-500 px-3 text-white">➤</button>
+        </div>
+        <div class="space-y-5">
+          <div class="flex gap-3">
+            <img src="https://picsum.photos/seed/u1/40/40" class="h-8 w-8 rounded-full" alt="" />
+            <div class="flex-1">
+              <div class="rounded-lg bg-slate-800 px-3 py-2">
+                <div class="flex justify-between"><span class="text-sm font-medium">Noah Castro</span><span class="text-xs text-slate-500">2 hours ago</span></div>
+                <p class="mt-1 text-sm">This is stunning. The light is doing all the work and yet it feels effortless.</p>
+              </div>
+              <div class="ml-8 mt-3 border-l border-slate-800 pl-4">
+                <div class="flex gap-3">
+                  <img src="https://picsum.photos/seed/u2/40/40" class="h-8 w-8 rounded-full" alt="" />
+                  <div class="rounded-lg bg-slate-800 px-3 py-2">
+                    <div class="flex justify-between"><span class="text-sm font-medium">Ava Bennett</span><span class="text-xs text-slate-500">1 hour ago</span></div>
+                    <p class="mt-1 text-sm">Thank you so much! Means a lot.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <img src="https://picsum.photos/seed/u3/40/40" class="h-8 w-8 rounded-full" alt="" />
+            <div class="flex-1 rounded-lg bg-slate-800 px-3 py-2">
+              <div class="flex justify-between"><span class="text-sm font-medium">Mia Okafor</span><span class="text-xs text-slate-500">5 hours ago</span></div>
+              <p class="mt-1 text-sm">Incredible composition. How long did you wait for this?</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="space-y-5">
+      <div>
+        <h1 class="text-2xl font-bold">Golden Horizon</h1>
+        <p class="mt-2 text-sm text-slate-400">Shot during the blue hour after a long hike. The light only lasted a few minutes.</p>
+      </div>
+      <div class="flex items-center justify-between rounded-lg border border-slate-800 p-3">
+        <div class="flex items-center gap-3">
+          <img src="https://picsum.photos/seed/u2/48/48" class="h-10 w-10 rounded-full" alt="" />
+          <div><p class="font-medium">Ava Bennett</p><p class="text-xs text-slate-500">@avabennett</p></div>
+        </div>
+        <button class="rounded-md bg-sky-500 px-3 py-1.5 text-sm font-medium text-white">Follow</button>
+      </div>
+      <div class="flex gap-2">
+        <button class="flex-1 rounded-md border border-slate-700 py-2 text-sm">♥ 842</button>
+        <button class="flex-1 rounded-md border border-slate-700 py-2 text-sm">🔖 124</button>
+        <button class="rounded-md border border-slate-700 px-3">+</button>
+      </div>
+      <div class="flex gap-4 text-sm text-slate-400"><span>👁 5,210</span><span>💬 3</span><span>2 days ago</span></div>
+      <div class="flex flex-wrap gap-2">
+        <span class="rounded-full bg-slate-800 px-2.5 py-0.5 text-xs">Landscape</span>
+        <span class="rounded-full border border-slate-700 px-2.5 py-0.5 text-xs">#sunset</span>
+        <span class="rounded-full border border-slate-700 px-2.5 py-0.5 text-xs">#golden-hour</span>
+        <span class="rounded-full border border-slate-700 px-2.5 py-0.5 text-xs">#mountains</span>
+      </div>
+      <div class="rounded-lg border border-slate-800 p-4">
+        <h3 class="mb-3 text-sm font-semibold">📷 Capture details</h3>
+        <dl class="grid grid-cols-2 gap-2 text-sm">
+          <div><dt class="text-xs text-slate-500">Camera</dt><dd class="font-medium">Canon EOS R5</dd></div>
+          <div><dt class="text-xs text-slate-500">Lens</dt><dd class="font-medium">RF 24-70mm f/2.8</dd></div>
+          <div><dt class="text-xs text-slate-500">Aperture</dt><dd class="font-medium">f/8</dd></div>
+          <div><dt class="text-xs text-slate-500">Shutter</dt><dd class="font-medium">1/250s</dd></div>
+          <div><dt class="text-xs text-slate-500">ISO</dt><dd class="font-medium">100</dd></div>
+          <div><dt class="text-xs text-slate-500">Focal length</dt><dd class="font-medium">35mm</dd></div>
+        </dl>
+      </div>
+    </aside>
+  </div>
+</main>
+</body>
+</html>

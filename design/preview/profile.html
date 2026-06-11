@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>X Frameza — Profile</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  body{font-family:ui-sans-serif,system-ui,sans-serif}
+  .masonry { column-gap: 1rem; columns: 1; }
+  @media (min-width:640px){ .masonry{ columns:2 } }
+  @media (min-width:1024px){ .masonry{ columns:3 } }
+  .masonry > * { break-inside: avoid; margin-bottom: 1rem; }
+</style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+
+<header class="sticky top-0 z-40 border-b border-slate-800 bg-slate-950/80 backdrop-blur">
+  <div class="mx-auto flex h-16 max-w-7xl items-center gap-4 px-6">
+    <a href="index.html" class="flex items-center gap-2 text-lg font-bold"><span class="text-sky-400">◉</span> X Frameza</a>
+  </div>
+</header>
+
+<div class="relative h-64 w-full bg-slate-900">
+  <img src="https://picsum.photos/seed/frameza-cover/1600/400" class="h-full w-full object-cover" alt="" />
+  <div class="absolute inset-0 bg-gradient-to-t from-slate-950 to-transparent"></div>
+</div>
+
+<div class="mx-auto -mt-16 max-w-7xl px-6 pb-12">
+  <div class="flex items-end justify-between">
+    <div class="flex items-end gap-4">
+      <img src="https://picsum.photos/seed/u2/120/120" class="h-28 w-28 rounded-full border-4 border-slate-950" alt="" />
+      <div class="pb-2">
+        <h1 class="text-2xl font-bold">Ava Bennett</h1>
+        <p class="text-slate-500">@avabennett</p>
+      </div>
+    </div>
+    <button class="mb-2 rounded-md bg-sky-500 px-4 py-2 text-sm font-medium text-white">Follow</button>
+  </div>
+
+  <p class="mt-4 max-w-2xl text-sm">Landscape photographer chasing light across the northern coast.</p>
+  <div class="mt-3 flex flex-wrap gap-4 text-sm text-slate-400">
+    <span>📍 Oslo, NO</span><span>🔗 avabennett.photo</span><span>📅 Joined March 2025</span>
+  </div>
+
+  <div class="mt-5 flex gap-6 border-y border-slate-800 py-4">
+    <div><p class="text-xl font-bold">38</p><p class="text-xs text-slate-500">Uploads</p></div>
+    <div><p class="text-xl font-bold">31</p><p class="text-xs text-slate-500">Photos</p></div>
+    <div><p class="text-xl font-bold">7</p><p class="text-xs text-slate-500">Videos</p></div>
+    <div><p class="text-xl font-bold">1.2K</p><p class="text-xs text-slate-500">Followers</p></div>
+    <div><p class="text-xl font-bold">214</p><p class="text-xs text-slate-500">Following</p></div>
+  </div>
+
+  <div class="mt-6 inline-flex rounded-md bg-slate-900 p-1 text-sm">
+    <button class="rounded bg-slate-950 px-3 py-1.5">All</button>
+    <button class="px-3 py-1.5 text-slate-400">Photos</button>
+    <button class="px-3 py-1.5 text-slate-400">Videos</button>
+  </div>
+
+  <div class="masonry mt-4" id="grid"></div>
+</div>
+
+<script>
+  const sizes=[[600,800],[600,400],[600,600],[600,500],[600,750],[600,450]];
+  let html='';
+  for(let i=0;i<9;i++){const[w,h]=sizes[i%sizes.length];
+    html+=`<a href="media-detail.html" class="block overflow-hidden rounded-xl"><img src="https://picsum.photos/seed/prof-${i}/${w}/${h}" class="w-full object-cover" alt=""/></a>`;}
+  document.getElementById('grid').innerHTML=html;
+</script>
+</body>
+</html>
